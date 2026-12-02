@@ -40,6 +40,19 @@
       <sub>Offline iPad coloring book for kids 5 and under. No ads, no network</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://apps.apple.com/app/%E5%85%AC%E8%BB%8A%E8%BD%89%E4%B9%98%E8%A6%8F%E5%8A%83/id6841497622"><img src="./assets/icons/bus.svg" width="72" height="72" alt="公車轉乘規劃"></a><br>
+      <b><a href="https://apps.apple.com/app/%E5%85%AC%E8%BB%8A%E8%BD%89%E4%B9%98%E8%A6%8F%E5%8A%83/id6841497622">公車轉乘規劃</a></b><br>
+      <sub>Taipei &amp; New Taipei bus trip planner. Direct and one-transfer routes with live arrivals · <a href="https://linzeyan.github.io/bus/">Website</a></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://apps.apple.com/app/%E5%8B%95%E7%89%A9%E5%9C%96%E5%8D%A1/id6841524783"><img src="./assets/icons/animal.svg" width="72" height="72" alt="動物圖卡"></a><br>
+      <b><a href="https://apps.apple.com/app/%E5%8B%95%E7%89%A9%E5%9C%96%E5%8D%A1/id6841524783">動物圖卡</a></b><br>
+      <sub>iPad animal picture cards for little kids. Real photos, sounds, Chinese &amp; English names. Offline, no ads · <a href="https://linzeyan.github.io/AnimalPictureCards/">Website</a></sub>
+    </td>
+    <td align="center" valign="top" width="33%"></td>
+  </tr>
 </table>
 
 ### Desktop Apps
