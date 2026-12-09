@@ -177,7 +177,11 @@
       <b><a href="https://github.com/linzeyan/nginx">nginx</a></b><br>
       <sub>Auto-built, statically linked nginx / OpenResty <code>.deb</code> / <code>.rpm</code>, tracking upstream releases</sub>
     </td>
-    <td valign="top" width="50%"></td>
+    <td valign="top" width="50%">
+      <a href="https://linzeyan.github.io/strata/"><img align="absmiddle" src="./assets/icons/strata.svg" width="32" height="32" alt="strata"></a>
+      <b><a href="https://github.com/linzeyan/strata">strata</a></b><br>
+      <sub>Distributed SQL database that speaks Postgres 17: tables sharded across Postgres nodes, columnstore in Parquet on S3</sub>
+    </td>
   </tr>
 </table>
 
@@ -251,7 +255,11 @@
       <b><a href="https://github.com/linzeyan/charta">charta</a></b><br>
       <sub>59 interactive chart types for the web, egui, Slint, Gio and Fyne — Rust and Go ports that render identically</sub>
     </td>
-    <td valign="top" width="50%"></td>
+    <td valign="top" width="50%">
+      <a href="https://github.com/linzeyan/migrate"><img align="absmiddle" src="./assets/icons/migrate.svg" width="32" height="32" alt="migrate"></a>
+      <b><a href="https://github.com/linzeyan/migrate">migrate</a></b><br>
+      <sub>Go: versioned SQL migrations, library and CLI — batches, rollback without dirty state, schema diff</sub>
+    </td>
   </tr>
 </table>
 
