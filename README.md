@@ -52,8 +52,8 @@
       <sub>iPad animal picture cards for little kids. Real photos, sounds, Chinese &amp; English names. Offline, no ads · <a href="https://linzeyan.github.io/AnimalPictureCards/">Website</a></sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://linzeyan.github.io/drawerly/"><img src="./assets/icons/drawerly.svg" width="72" height="72" alt="收哪裡"></a><br>
-      <b><a href="https://linzeyan.github.io/drawerly/">收哪裡</a></b><br>
+      <a href="https://apps.apple.com/app/drawerly/id6845588849"><img src="./assets/icons/drawerly.svg" width="72" height="72" alt="Drawerly"></a><br>
+      <b><a href="https://apps.apple.com/app/drawerly/id6845588849">Drawerly</a></b><br>
       <sub>Home storage inventory for iPhone &amp; iPad. Search shows which drawer; QR labels open with the Camera; share with family · <a href="https://linzeyan.github.io/drawerly/">Website</a></sub>
     </td>
   </tr>
