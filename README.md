@@ -71,7 +71,7 @@
     <td valign="top" width="50%">
       <a href="https://apps.apple.com/app/wifidetect/id6823874308"><img align="absmiddle" src="./assets/icons/wifidetect.svg" width="32" height="32" alt="WiFiDetect"></a>
       <b><a href="https://apps.apple.com/app/wifidetect/id6823874308">WiFiDetect</a></b><br>
-      <sub>Wi-Fi signal, traffic and HTTP(S) debugging for macOS, with an iPhone &amp; iPad companion</sub>
+      <sub>Wi-Fi, Bluetooth and router 4G signal, traffic and HTTP(S) debugging for macOS, with an iPhone &amp; iPad app</sub>
     </td>
   </tr>
   <tr>
