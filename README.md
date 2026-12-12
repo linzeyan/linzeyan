@@ -15,12 +15,12 @@
     <td align="center" valign="top" width="33%">
       <a href="https://apps.apple.com/tw/app/simple-cf/id6785373007"><img src="./assets/icons/simple-cf.svg" width="72" height="72" alt="Simple CF"></a><br>
       <b><a href="https://apps.apple.com/tw/app/simple-cf/id6785373007">Simple CF</a></b><br>
-      <sub>Fast, native iOS &amp; iPadOS client for your Cloudflare account</sub>
+      <sub>Fast, native iOS &amp; iPadOS client for your Cloudflare account · <a href="https://linzeyan.github.io/cloudflare/">Website</a></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://apps.apple.com/app/ambientsound/id6792389273"><img src="./assets/icons/ambientsound.svg" width="72" height="72" alt="AmbientSound"></a><br>
       <b><a href="https://apps.apple.com/app/ambientsound/id6792389273">AmbientSound</a></b><br>
-      <sub>Ink-wash styled white noise &amp; sleep app. Play and mix ambient sounds</sub>
+      <sub>Ink-wash styled white noise &amp; sleep app. Play and mix ambient sounds · <a href="https://linzeyan.github.io/AmbientSound/">Website</a></sub>
     </td>
   </tr>
   <tr>
@@ -32,12 +32,12 @@
     <td align="center" valign="top" width="33%">
       <a href="https://apps.apple.com/app/ringtone-cutter/id6823386594"><img src="./assets/icons/ringtone-cutter.svg" width="72" height="72" alt="Ringtone Cutter"></a><br>
       <b><a href="https://apps.apple.com/app/ringtone-cutter/id6823386594">Ringtone Cutter</a></b><br>
-      <sub>Trim any song into an iPhone ringtone. Waveform editor, fades, one-tap “Use as Ringtone”</sub>
+      <sub>Trim any song into an iPhone ringtone. Waveform editor, fades, one-tap “Use as Ringtone” · <a href="https://linzeyan.github.io/RingtoneCutter/">Website</a></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://apps.apple.com/app/%E5%B0%8F%E6%98%9F%E6%98%9F%E5%A1%97%E8%89%B2/id6823662245"><img src="./assets/icons/little-star.svg" width="72" height="72" alt="小星星塗色"></a><br>
       <b><a href="https://apps.apple.com/app/%E5%B0%8F%E6%98%9F%E6%98%9F%E5%A1%97%E8%89%B2/id6823662245">小星星塗色</a></b><br>
-      <sub>Offline iPad coloring book for kids 5 and under. No ads, no network</sub>
+      <sub>Offline iPad coloring book for kids 5 and under. No ads, no network · <a href="https://linzeyan.github.io/LittleStarColoring/">Website</a></sub>
     </td>
   </tr>
   <tr>
@@ -78,7 +78,7 @@
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/assistant"><img align="absmiddle" src="./assets/icons/assistant.svg" width="32" height="32" alt="Assistant"></a>
       <b><a href="https://github.com/linzeyan/assistant">Assistant</a></b><br>
-      <sub>Private, fully local AI assistant for Apple Silicon Macs</sub>
+      <sub>Private, fully local AI assistant for Apple Silicon Macs · <a href="https://linzeyan.github.io/assistant/">Website</a></sub>
     </td>
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/dbeaver"><img align="absmiddle" src="./assets/icons/dbclient.svg" width="32" height="32" alt="DbClient"></a>
@@ -90,19 +90,19 @@
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/viewer"><img align="absmiddle" src="./assets/icons/viewer.svg" width="32" height="32" alt="Viewer"></a>
       <b><a href="https://github.com/linzeyan/viewer">Viewer</a></b><br>
-      <sub>Lightweight image viewer for macOS &amp; Windows — opens a 48 MP photo in ~75 MB of memory</sub>
+      <sub>Lightweight image viewer for macOS &amp; Windows — opens a 48 MP photo in ~75 MB of memory · <a href="https://linzeyan.github.io/viewer/">Website</a></sub>
     </td>
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/FontsMaker"><img align="absmiddle" src="./assets/icons/fontsmaker.svg" width="32" height="32" alt="FontsMaker"></a>
       <b><a href="https://github.com/linzeyan/FontsMaker">FontsMaker</a></b><br>
-      <sub>Turn open-source fonts into e-reader fonts — embolden, pseudo-vertical, simplified → traditional</sub>
+      <sub>Turn open-source fonts into e-reader fonts — embolden, pseudo-vertical, simplified → traditional · <a href="https://linzeyan.github.io/FontsMaker/">Website</a></sub>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/InputMethodEditor"><img align="absmiddle" src="./assets/icons/ime.svg" width="32" height="32" alt="InputMethodEditor"></a>
       <b><a href="https://github.com/linzeyan/InputMethodEditor">InputMethodEditor</a></b><br>
-      <sub>Windows Chinese IME (Zhuyin &amp; Pinyin) built on libchewing</sub>
+      <sub>Windows Chinese IME (Zhuyin &amp; Pinyin) built on libchewing · <a href="https://linzeyan.github.io/InputMethodEditor/">Website</a></sub>
     </td>
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/macshot"><img align="absmiddle" src="./assets/icons/macshot.svg" width="32" height="32" alt="macshot for Windows"></a>
@@ -114,12 +114,12 @@
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/LiteBrowser"><img align="absmiddle" src="./assets/icons/litebrowser.svg" width="32" height="32" alt="LiteBrowser"></a>
       <b><a href="https://github.com/linzeyan/LiteBrowser">LiteBrowser</a></b><br>
-      <sub>Tabbed browser for low-memory Windows / VDI — freezes idle tabs, Chrome extensions, built-in MCP server</sub>
+      <sub>Tabbed browser for low-memory Windows / VDI — freezes idle tabs, Chrome extensions, built-in MCP server · <a href="https://linzeyan.github.io/LiteBrowser/">Website</a></sub>
     </td>
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/testing"><img align="absmiddle" src="./assets/icons/apitool.svg" width="32" height="32" alt="apitool"></a>
       <b><a href="https://github.com/linzeyan/testing">apitool</a></b><br>
-      <sub>Portable Postman-style API client — REST, GraphQL, WebSocket, gRPC, MQTT. Unzip and run</sub>
+      <sub>Portable Postman-style API client — REST, GraphQL, WebSocket, gRPC, MQTT. Unzip and run · <a href="https://linzeyan.github.io/testing/">Website</a></sub>
     </td>
   </tr>
 </table>
@@ -143,7 +143,7 @@
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/vscode-syntax"><img align="absmiddle" src="./assets/icons/poly.svg" width="32" height="32" alt="Poly"></a>
       <b><a href="https://github.com/linzeyan/vscode-syntax">Poly</a></b><br>
-      <sub>One CLI + one VSCode extension that replace a pile of per-language highlight / lint / format extensions</sub>
+      <sub>One CLI + one VSCode extension that replace a pile of per-language highlight / lint / format extensions · <a href="https://linzeyan.github.io/vscode-syntax/">Website</a></sub>
     </td>
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/file-format-extension"><img align="absmiddle" src="./assets/icons/file-format-viewer.svg" width="32" height="32" alt="file-format-viewer"></a>
@@ -155,7 +155,7 @@
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/s3dal"><img align="absmiddle" src="./assets/icons/s3dal.svg" width="32" height="32" alt="s3dal"></a>
       <b><a href="https://github.com/linzeyan/s3dal">s3dal</a></b><br>
-      <sub>S3 API in front of a local directory, another S3, Azure Blob or GCS — one binary, or embed as a library</sub>
+      <sub>S3 API in front of a local directory, another S3, Azure Blob or GCS — one binary, or embed as a library · <a href="https://linzeyan.github.io/s3dal/">Website</a></sub>
     </td>
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/formatter"><img align="absmiddle" src="./assets/icons/formatter.svg" width="32" height="32" alt="formatter"></a>
