@@ -57,6 +57,15 @@
       <sub>Home storage inventory for iPhone &amp; iPad. Search shows which drawer; QR labels open with the Camera; share with family · <a href="https://linzeyan.github.io/drawerly/">Website</a></sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://apps.apple.com/app/%EF%BD%8Dfa/id6846413478"><img src="./assets/icons/mfa.svg" width="72" height="72" alt="MFA"></a><br>
+      <b><a href="https://apps.apple.com/app/%EF%BD%8Dfa/id6846413478">MFA</a></b><br>
+      <sub>Two-factor codes for iPhone &amp; iPad, encrypted on the device. Encrypted sync, passkeys, Face ID lock. No account · <a href="https://linzeyan.github.io/MFA/">Website</a></sub>
+    </td>
+    <td align="center" valign="top" width="33%"></td>
+    <td align="center" valign="top" width="33%"></td>
+  </tr>
 </table>
 
 ### Desktop Apps
