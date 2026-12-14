@@ -243,7 +243,11 @@
       <b><a href="https://universal-ex.pages.dev">Universe</a></b><br>
       <sub>Animated solar system &amp; Milky Way — rotation and orbits</sub>
     </td>
-    <td valign="top" width="50%"></td>
+    <td valign="top" width="50%">
+      <a href="https://linzeyan.github.io/critical/"><img align="absmiddle" src="./assets/icons/critical.svg" width="32" height="32" alt="Critical"></a>
+      <b><a href="https://linzeyan.github.io/critical/">Critical</a></b><br>
+      <sub>Design a truss bridge, drive a truck over it and watch the forces, or blow one up — also for macOS, Windows &amp; Linux · <a href="https://github.com/linzeyan/critical/releases/latest">Downloads</a></sub>
+    </td>
   </tr>
 </table>
 
