@@ -27,7 +27,7 @@
     <td align="center" valign="top" width="33%">
       <a href="https://apps.apple.com/app/minigames/id6795174941"><img src="./assets/icons/minigames.svg" width="72" height="72" alt="MiniGames"></a><br>
       <b><a href="https://apps.apple.com/app/minigames/id6795174941">MiniGames</a></b><br>
-      <sub>Twenty-five Taiwanese childhood mini games, offline with no ads</sub>
+      <sub>Taiwanese childhood mini games, offline with no ads</sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://apps.apple.com/app/ringtone-cutter/id6823386594"><img src="./assets/icons/ringtone-cutter.svg" width="72" height="72" alt="Ringtone Cutter"></a><br>
