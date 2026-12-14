@@ -239,9 +239,9 @@
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <a href="https://universal-ex.pages.dev"><img align="absmiddle" src="./assets/icons/universe.svg" width="32" height="32" alt="Universe"></a>
-      <b><a href="https://universal-ex.pages.dev">Universe</a></b><br>
-      <sub>Animated solar system &amp; Milky Way — rotation and orbits</sub>
+      <a href="https://linzeyan.github.io/universal/"><img align="absmiddle" src="./assets/icons/universe.svg" width="32" height="32" alt="Universe"></a>
+      <b><a href="https://linzeyan.github.io/universal/">Universe</a></b><br>
+      <sub>True-scale universe from Earth to the Milky Way and the cosmic web, built on observed data</sub>
     </td>
     <td valign="top" width="50%">
       <a href="https://linzeyan.github.io/critical/"><img align="absmiddle" src="./assets/icons/critical.svg" width="32" height="32" alt="Critical"></a>
