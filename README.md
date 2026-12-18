@@ -128,7 +128,7 @@
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/testing"><img align="absmiddle" src="./assets/icons/apitool.svg" width="32" height="32" alt="apitool"></a>
       <b><a href="https://github.com/linzeyan/testing">apitool</a></b><br>
-      <sub>Portable Postman-style API client — REST, GraphQL, WebSocket, gRPC, MQTT. Unzip and run · <a href="https://linzeyan.github.io/testing/">Website</a></sub>
+      <sub>Portable Postman-style API client — REST, GraphQL, WebSocket, gRPC, MQTT. egui and GPUI editions; unzip and run · <a href="https://linzeyan.github.io/testing/">Website</a></sub>
     </td>
   </tr>
 </table>
