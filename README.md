@@ -131,6 +131,14 @@
       <sub>Portable Postman-style API client — REST, GraphQL, WebSocket, gRPC, MQTT. egui and GPUI editions; unzip and run · <a href="https://linzeyan.github.io/testing/">Website</a></sub>
     </td>
   </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://github.com/linzeyan/VDITerm"><img align="absmiddle" src="./assets/icons/vditerm.svg" width="32" height="32" alt="VDITerm"></a>
+      <b><a href="https://github.com/linzeyan/VDITerm">VDITerm</a></b><br>
+      <sub>Terminal for Windows / VDI without a GPU — draws on the CPU, only the cells that changed; WSL and PowerShell · <a href="https://linzeyan.github.io/VDITerm/">Website</a></sub>
+    </td>
+    <td valign="top" width="50%"></td>
+  </tr>
 </table>
 
 > [!TIP]
