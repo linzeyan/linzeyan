@@ -63,7 +63,11 @@
       <b><a href="https://apps.apple.com/app/%EF%BD%8Dfa/id6846413478">MFA</a></b><br>
       <sub>Two-factor codes for iPhone &amp; iPad, encrypted on the device. Encrypted sync, passkeys, Face ID lock. No account · <a href="https://linzeyan.github.io/MFA/">Website</a></sub>
     </td>
-    <td align="center" valign="top" width="33%"></td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://apps.apple.com/app/%E5%B0%8F%E6%98%9F%E6%98%9F%E6%A8%82%E5%99%A8/id6851136885"><img src="./assets/icons/little-star-music.svg" width="72" height="72" alt="小星星樂器"></a><br>
+      <b><a href="https://apps.apple.com/app/%E5%B0%8F%E6%98%9F%E6%98%9F%E6%A8%82%E5%99%A8/id6851136885">小星星樂器</a></b><br>
+      <sub>iPad keyboard and guitar for kids 5 and under. Follow the star to play a whole song. Offline, no ads · <a href="https://linzeyan.github.io/LittleStarMusic/">Website</a></sub>
+    </td>
     <td align="center" valign="top" width="33%"></td>
   </tr>
 </table>
