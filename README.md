@@ -261,6 +261,18 @@
       <sub>Design a truss bridge, drive a truck over it and watch the forces, or blow one up — also for macOS, Windows &amp; Linux · <a href="https://github.com/linzeyan/critical/releases/latest">Downloads</a></sub>
     </td>
   </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://linzeyan.github.io/tg-stickers/"><img align="absmiddle" src="./assets/icons/tg-stickers.svg" width="32" height="32" alt="Telegram 貼圖製作"></a>
+      <b><a href="https://linzeyan.github.io/tg-stickers/">Telegram 貼圖製作</a></b><br>
+      <sub>Turn images, GIFs and videos into Telegram stickers in your browser, or open it from the bot and put them straight into a pack</sub>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://linzeyan.github.io/signal-stickers/"><img align="absmiddle" src="./assets/icons/signal-stickers.svg" width="32" height="32" alt="Signal 貼圖製作"></a>
+      <b><a href="https://linzeyan.github.io/signal-stickers/">Signal 貼圖製作</a></b><br>
+      <sub>Turn images, GIFs or a whole Telegram pack into Signal stickers, zipped for Signal Desktop</sub>
+    </td>
+  </tr>
 </table>
 
 ### Libraries
