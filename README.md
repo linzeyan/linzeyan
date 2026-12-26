@@ -201,7 +201,7 @@ scoop install linzeyan/<app>
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/redis-top-keys-analyzer"><img align="absmiddle" src="./assets/icons/redis-top-keys.svg" width="32" height="32" alt="redis-top-keys-analyzer"></a>
       <b><a href="https://github.com/linzeyan/redis-top-keys-analyzer">redis-top-keys-analyzer</a></b><br>
-      Find the biggest and hottest keys in Redis
+      Find the Redis keys that use the most memory
     </td>
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/proxy-manager"><img align="absmiddle" src="./assets/icons/pm.svg" width="32" height="32" alt="pm"></a>
