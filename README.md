@@ -182,7 +182,7 @@ scoop install linzeyan/<app>
     <td valign="top" width="50%">
       <a href="https://github.com/linzeyan/file-format-extension"><img align="absmiddle" src="./assets/icons/file-format-viewer.svg" width="32" height="32" alt="file-format-viewer"></a>
       <b><a href="https://github.com/linzeyan/file-format-extension">file-format-viewer</a></b><br>
-      Browser extension that pretty-prints and syntax-highlights raw data and config files
+      Browser extension that pretty-prints and syntax-highlights raw data and config files · <a href="https://linzeyan.github.io/file-format-extension/">Website</a>
     </td>
   </tr>
   <tr>
